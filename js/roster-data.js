@@ -28,13 +28,15 @@ window.ROSTER = {
     { number: 1,  first: "First", last: "Last", position: "GK", grade: "Senior", year: "2027", saves: 0, seasons: 3, photo: "" },
     { number: 24, first: "First", last: "Last", position: "GK", grade: "Junior", year: "2028", saves: 0, seasons: 2, photo: "" },
     // Defenders
-    { number: 4,  first: "First", last: "Last", position: "DF", grade: "Junior", year: "2028", goals: 0, assists: 0, seasons: 2, photo: "" },
+    { number: 4,  first: "Justin", last: "Aguirre", position: "CB", grade: "Sophomore", year: "2029", goals: 2, assists: 5, seasons: 2, photo: "justin-aguirre.jpg" },
+    { number: 28,  first: "Chase", last: "Witz", position: "CB", grade: "Sophomore", year: "2029", goals: 2, assists: 2, seasons: 1, photo: "chase-witz.jpg" },
     // Midfielders
-    { number: 8,  first: "First", last: "Last", position: "MF", grade: "Senior", year: "2027", goals: 0, assists: 0, seasons: 3, photo: "" },
+    { number: 8,  first: "Gustavo", last: "Talrico", position: "DM", grade: "Junior", year: "2028", goals: 1, assists: 0, seasons: 3, photo: "gustavo-t.jpg" },
     // Wingers
-    { number: 11, first: "First", last: "Last", position: "W",  grade: "Senior", year: "2027", goals: 0, assists: 0, seasons: 3, photo: "" },
+    { number: 29, first: "Ben", last: "Smith", position: "W",  grade: "Junior", year: "2028", goals: 3, assists: 9, seasons: 2, photo: "ben-smith.jpg" },
     // Strikers
     { number: 7,  first: "Grayson", last: "Gorski", position: "ST", grade: "Sophomore", year: "2029", goals: 26, assists: 8, seasons: 2, photo: "gg.jpg" },
+    { number: 9,  first: "Will", last: "Salamone", position: "ST", grade: "Junior", year: "2028", goals: 3, assists: 3, seasons: 1, photo: "will-salamone.jpg" },
   ],
 
   jv: [
