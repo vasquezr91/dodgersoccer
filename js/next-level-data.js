@@ -24,6 +24,7 @@ window.NEXT_LEVEL = {
   "gui-dos-santos.jpg": {
     stats: [ ["Goals", 33], ["Assists", 27], ["Varsity Years", "4"] ],
     accolades: [
+      "NJSIAA Group II State Champion"
       "All-State North II (2025)",
       "All-State NJ.com 3rd Team (2025)",
       "All-County 2nd Team (2025)",
@@ -36,7 +37,7 @@ window.NEXT_LEVEL = {
   },
   // Schuyler Fuchsman
   "schuyler-fuchsman.jpg": {
-    stats: [ ["Goals", ""], ["Assists", 11], ["Varsity Years", "1"] ],
+    stats: [ ["Goals", 2], ["Assists", 8], ["Varsity Years", "1"] ],
     accolades: [
     ],
   },
@@ -44,9 +45,7 @@ window.NEXT_LEVEL = {
   "matt-gilbert.jpg": {
     stats: [ ["Saves", 180], ["Shutouts", 32], ["Varsity Years", "4"] ],
     accolades: [
-      "All-County 1st Team (2011)",
-      "All-County 1st Team (2010)",
-      "All-County 1st Team (2009)",
+      "3x All-County 1st Team (09,10,11)",
     ],
   },
   // Jonathon Aguirre
@@ -59,8 +58,9 @@ window.NEXT_LEVEL = {
   },
   // Nolan Keane
   "nolan-keane.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", "3"] ],
+    stats: [ ["Goals", 9], ["Assists", 8], ["Varsity Years", "3"] ],
     accolades: [
+      "NJSIAA Group II State Champion"
       "All-State North II (2025)",
       "All-County 3rd Team (2025)",
     ],
@@ -69,50 +69,49 @@ window.NEXT_LEVEL = {
   "mm.jpg": {
     stats: [ ["Goals", 35], ["Assists", 17], ["Varsity Years", "4"] ],
     accolades: [
+      "USC All-Region (2024)",
       "All-State SCANJ 1st Team (2024)",
       "North II Sectional Player of the Year (2024)",
-      "All-State North II (2024)",
+      "2x All-State North II (23,24)",
       "All-State All Group 2 (2024)",
-      "All-County 1st Team (2024)",
       "Morris County Player of the Year (2024)",
-      "All-Region (2024)",
-      "All-State North II (2023)",
+      "All-County 1st Team (2024)",
       "All-County 3rd Team (2023)",
     ],
   },
   // JD Aritzabal
   "jd.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 1], ["Assists", 3], ["Varsity Years", 3] ],
     accolades: [
       "All-County Honorable Mention (2024)",
     ],
   },
   // Juan Pineda
   "Juan-Pineda.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 1], ["Assists", 2], ["Varsity Years", 3] ],
     accolades: [
     ],
   },
   // Christian Williams
   "christian-williams.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 2], ["Assists", 5], ["Varsity Years", 3] ],
     accolades: [
       "All-County Honorable Mention (2020)",
     ],
   },
   // Brandom Ocampo
   "Brandom-Ocampo.jpg": {
-    stats: [ ["Goals", 18], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 18], ["Assists", 7], ["Varsity Years", 2] ],
     accolades: [
       "All-State 3rd Team (2019)",
-      "All-County 2nd Team (2019)",
+      "2x All-County 2nd Team (18, 19)",
       "All-State Honorable Mention (2018)",
       "All-County 2nd Team (2018)",
     ],
   },
   // Lucas DiGiacomo
   "lucas-digiacomo.jpg": {
-    stats: [ ["Goals", 36], ["Assists", 34], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 36], ["Assists", 34], ["Varsity Years", 3] ],
     accolades: [
       "All-State 1st Team (2018)",
       "All-County 1st Team (2018)",
@@ -122,35 +121,35 @@ window.NEXT_LEVEL = {
   },
   // Matt Warshaw
   "matt-warshaw.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 11], ["Assists", 8], ["Varsity Years", 3] ],
     accolades: [
       "All-County Honorable Mention (2017)",
     ],
   },
   // Anton Benedikt
   "Anton-Benedikt.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 14], ["Assists", 8], ["Varsity Years", 2] ],
     accolades: [
       "All-County 2nd Team (2012)",
     ],
   },
   // Vincent Bennett
   "vincent-bennett.jpg": {
-    stats: [ ["Goals", 24], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 24], ["Assists", 7], ["Varsity Years", 2] ],
     accolades: [
       "All-County 2nd Team (2011)",
     ],
   },
   // Daniel Giraldo
   "daniel-giraldo.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 10], ["Assists", 3], ["Varsity Years", 2] ],
     accolades: [
       "All-County 2nd Team (2010)",
     ],
   },
   // Jackson Hurst
   "jackson-hurst.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 9], ["Assists", 9], ["Varsity Years", 2] ],
     accolades: [
     ],
   },
@@ -180,7 +179,7 @@ window.NEXT_LEVEL = {
   },
   // Santiago Rodriguez
   "santi-rodriguez.jpg": {
-    stats: [ ["Goals", ""], ["Assists", 17], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 8], ["Assists", 17], ["Varsity Years", 4] ],
     accolades: [
       "All-State North II (2024)",
       "All-State 2nd Team (2024)",
@@ -189,7 +188,7 @@ window.NEXT_LEVEL = {
   },
   // Brendan Armstrong
   "brendan-armstrong.jpg": {
-    stats: [ ["Saves", 387], ["Shutouts", 17], ["Varsity Years", ""] ],
+    stats: [ ["Saves", 387], ["Shutouts", 17], ["Varsity Years", 4] ],
     accolades: [
       "All-County Honorable Mention (2019)",
       "All-State Honorable Mention (2018)",
@@ -199,14 +198,14 @@ window.NEXT_LEVEL = {
   },
   // Jack Flanagan
   "jack-flanagan.jpg": {
-    stats: [ ["Goals", ""], ["Assists", ""], ["Varsity Years", ""] ],
+    stats: [ ["Goals", 1], ["Assists", 1], ["Varsity Years", 3] ],
     accolades: [
       "All-County Honorable Mention (2018)",
     ],
   },
   // Michael Noto
   "michael-noto.jpg": {
-    stats: [ ["Saves", 82], ["Shutouts", 10], ["Varsity Years", ""] ],
+    stats: [ ["Saves", 82], ["Shutouts", 10], ["Varsity Years", 2] ],
     accolades: [
       "All-County 3rd Team (2014)",
     ],
