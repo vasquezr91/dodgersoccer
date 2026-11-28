@@ -24,7 +24,7 @@ window.NEXT_LEVEL = {
   "gui-dos-santos.jpg": {
     stats: [ ["Goals", 33], ["Assists", 27], ["Varsity Years", "4"] ],
     accolades: [
-      "NJSIAA Group II State Champion,"
+      "NJSIAA Group II State Champion",
       "All-State North II (2025)",
       "All-State NJ.com 3rd Team (2025)",
       "All-County 2nd Team (2025)",
@@ -60,7 +60,7 @@ window.NEXT_LEVEL = {
   "nolan-keane.jpg": {
     stats: [ ["Goals", 9], ["Assists", 8], ["Varsity Years", "3"] ],
     accolades: [
-      "NJSIAA Group II State Champion,"
+      "NJSIAA Group II State Champion",
       "All-State North II (2025)",
       "All-County 3rd Team (2025)",
     ],
