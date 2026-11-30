@@ -8,7 +8,25 @@
   var POS_ONE = {
     GK: "Goalkeeper", DF: "Defender", MF: "Midfielder", W: "Winger", ST: "Striker", FW: "Forward"
   };
-  var POS_ORDER = ["GK", "DF", "MF", "W", "ST", "FW"];
+  var POS_ORDER = ["GK", "DF", "MF", "W", "ST", "OTHER"];
+  POS.OTHER = "Other";
+
+  // Detailed positions -> which roster section they go in, and their full name
+  var DETAIL = {
+    GK:  ["GK", "Goalkeeper"],
+    CB:  ["DF", "Center Back"],    LB:  ["DF", "Left Back"],     RB:  ["DF", "Right Back"],
+    LWB: ["DF", "Left Wing Back"], RWB: ["DF", "Right Wing Back"], FB: ["DF", "Fullback"],
+    SW:  ["DF", "Sweeper"],        DF:  ["DF", "Defender"],      D:   ["DF", "Defender"],
+    DM:  ["MF", "Defensive Midfielder"], CDM: ["MF", "Defensive Midfielder"],
+    CM:  ["MF", "Central Midfielder"],   CAM: ["MF", "Attacking Midfielder"],
+    AM:  ["MF", "Attacking Midfielder"], LM:  ["MF", "Left Midfielder"],
+    RM:  ["MF", "Right Midfielder"],     MF:  ["MF", "Midfielder"], M: ["MF", "Midfielder"],
+    LW:  ["W", "Left Winger"],  RW: ["W", "Right Winger"],  W: ["W", "Winger"], WG: ["W", "Winger"],
+    ST:  ["ST", "Striker"],     CF: ["ST", "Center Forward"], FW: ["ST", "Forward"], F: ["ST", "Forward"], S: ["ST", "Striker"]
+  };
+  function code(p) { return String(p.position || "").trim().toUpperCase(); }
+  function posGroup(p) { var d = DETAIL[code(p)]; return d ? d[0] : "OTHER"; }
+  function fullPos(p) { var d = DETAIL[code(p)]; return d ? d[1] : (p.position || ""); }
   var PLACEHOLDER = "images/players/placeholder.png";
 
   function esc(s) {
@@ -27,7 +45,7 @@
       "<" + tag + ' class="pcard"' + extra + ">" +
         '<img class="pcard-photo" src="' + esc(photo) + '" alt="" loading="lazy" onerror="this.onerror=null;this.src=\'' + PLACEHOLDER + '\'">' +
         '<span class="pcard-num">' + esc(opts.big) + "</span>" +
-        '<span class="pcard-pos" title="' + esc(POS_ONE[p.position] || "") + '">' + esc(p.position || "") + "</span>" +
+        '<span class="pcard-pos" title="' + esc(fullPos(p)) + '">' + esc(code(p)) + "</span>" +
         '<span class="pcard-name"><span class="pcard-first">' + esc(p.first) + "</span>" +
         '<span class="pcard-last' + size + '">' + esc(last) + "</span></span>" +
         (opts.sub ? '<span class="pcard-sub">' + esc(opts.sub) + "</span>" : "") +
@@ -50,7 +68,7 @@
       }
       var html = "";
       POS_ORDER.forEach(function (pos) {
-        var group = players.filter(function (p) { return p.position === pos; })
+        var group = players.filter(function (p) { return posGroup(p) === pos; })
           .sort(function (a, b) { return (a.number || 0) - (b.number || 0); });
         if (!group.length) return;
         html += '<section class="pos-group"><h2>' + POS[pos] + '</h2><div class="pcard-grid">' +
@@ -72,8 +90,9 @@
         var b = e.target.closest(".pcard");
         if (!b) return;
         var p = byId[+b.getAttribute("data-index")];
-        var cfg = (window.ROSTER_STATS && window.ROSTER_STATS[p.position]) ||
-          (p.position === "GK" ? [["saves", "Saves"], ["seasons", "Seasons"]]
+        var RS = window.ROSTER_STATS || {};
+        var cfg = RS[code(p)] || RS[posGroup(p)] ||
+          (posGroup(p) === "GK" ? [["saves", "Saves"], ["seasons", "Seasons"]]
                                : [["goals", "Goals"], ["assists", "Assists"], ["seasons", "Seasons"]]);
         var stats = cfg.map(function (c) { return [c[1], p[c[0]]]; });
         var photo = p.photo ? "images/players/" + p.photo : PLACEHOLDER;
@@ -83,7 +102,7 @@
           '<div class="hof-info">' +
             '<p class="kicker">Varsity · #' + esc(p.number) + "</p>" +
             '<h2 id="player-name"><span>' + esc(p.first) + "</span> " + esc(p.last) + "</h2>" +
-            '<p class="hof-meta"><span class="pill">' + esc(POS_ONE[p.position] || p.position || "") + "</span>" +
+            '<p class="hof-meta"><span class="pill">' + esc(fullPos(p)) + "</span>" +
             (p.grade ? ' <span class="pill pill-light">' + esc(p.grade) + "</span>" : "") + "</p>" +
             "<h3>Graduation Year</h3>" +
             '<p class="grad-year">Class of ' + esc(p.year || "—") + "</p>" +
@@ -150,7 +169,7 @@
         '<div class="hof-info">' +
           '<p class="kicker">Hall of Fame · Class of ' + esc(p.year) + "</p>" +
           '<h2 id="hof-name"><span>' + esc(p.first) + "</span> " + esc(p.last) + "</h2>" +
-          '<p class="hof-meta"><span class="pill">' + esc(POS_ONE[p.position] || p.position || "") + "</span></p>" +
+          '<p class="hof-meta"><span class="pill">' + esc(fullPos(p)) + "</span></p>" +
           "<h3>Statistics</h3>" +
           '<div class="stat-row">' + (p.stats || []).map(function (s) {
             return '<div class="stat"><strong>' + esc(s[1]) + "</strong><span>" + esc(s[0]) + "</span></div>";
