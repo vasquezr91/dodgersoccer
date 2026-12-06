@@ -185,3 +185,12 @@ table.list { width: 100%; border-collapse: collapse; font-size: .95rem; }
 /* Keep the last dropdown (Resources) on screen */
 .nav > li.has-sub:last-child .sub { left: auto; right: 0; }
 #signup { scroll-margin-top: 96px; }
+
+/* Alumni Day photos: smaller, always two side by side */
+.alumni-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 720px; gap: 1rem; }
+.alumni-photos a { display: block; }
+.alumni-photos figcaption { padding: .5rem .75rem; font-size: .95rem; }
+@media (max-width: 600px) {
+  .alumni-photos { gap: .6rem; }
+  .alumni-photos figcaption { font-size: .8rem; padding: .4rem .5rem; }
+}
